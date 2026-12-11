@@ -4,6 +4,13 @@ All notable changes to Date Versioning (datevers.ing) are documented here. This 
 versioned with [Date Versioning](https://datevers.ing) itself: `YY.MM.DD`, with `-1`, `-2`
 and so on for further releases on the same day.
 
+## v26.12.11-1
+
+### Changed
+
+- The company number (13160574) on the Imprint, in the Privacy Policy and in the README links to Stux Group Ltd's
+  entry on Companies House
+
 ## v26.12.11
 
 ### Added
