@@ -4,6 +4,14 @@ All notable changes to Date Versioning (datevers.ing) are documented here. This 
 versioned with [Date Versioning](https://datevers.ing) itself: `YY.MM.DD`, with `-1`, `-2`
 and so on for further releases on the same day.
 
+## v26.12.11
+
+### Added
+
+- **ICO registration.** The Imprint and Privacy Policy say Stux Group Ltd is registered with the UK Information
+  Commissioner's Office as a data controller (registration number ZC302579, linked to its entry on ico.org.uk), and
+  the Privacy Policy explains how to complain to the ICO
+
 ## v26.11.15-1
 
 ### Changed
